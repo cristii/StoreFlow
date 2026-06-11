@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Ceramic candle holder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6efe6"/>
+      <stop offset="1" stop-color="#dfd2c2"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" x2="1">
+      <stop offset="0" stop-color="#d7b99a"/>
+      <stop offset="1" stop-color="#f0dfc9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)"/>
+  <ellipse cx="160" cy="190" rx="94" ry="18" fill="#c9b8a3" opacity=".45"/>
+  <path d="M106 102c0-30 24-54 54-54s54 24 54 54v44c0 24-19 43-43 43h-22c-24 0-43-19-43-43z" fill="url(#ceramic)"/>
+  <ellipse cx="160" cy="103" rx="54" ry="21" fill="#b89470"/>
+  <ellipse cx="160" cy="99" rx="36" ry="12" fill="#f3e3d0"/>
+  <path d="M154 84c4-19 14-21 17-38 10 16 14 32 3 46z" fill="#f59e0b"/>
+  <path d="M125 132c20 11 47 13 71 1" stroke="#b89470" stroke-width="7" opacity=".4" fill="none"/>
+</svg>

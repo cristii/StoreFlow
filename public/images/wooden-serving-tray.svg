@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Wooden serving tray on linen">
+  <defs>
+    <linearGradient id="linen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f2eee7"/>
+      <stop offset="1" stop-color="#d9cfc0"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="1">
+      <stop offset="0" stop-color="#8a5428"/>
+      <stop offset="0.55" stop-color="#c18445"/>
+      <stop offset="1" stop-color="#6f3d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#linen)"/>
+  <path d="M0 58c80 20 158-22 320 6v176H0z" fill="#e8e0d4"/>
+  <g transform="rotate(-8 160 128)">
+    <rect x="57" y="78" width="210" height="116" rx="14" fill="#6f3d1d"/>
+    <rect x="74" y="94" width="176" height="84" rx="9" fill="url(#wood)"/>
+    <path d="M80 120h164M82 148h160" stroke="#5f351b" stroke-width="7" opacity=".35"/>
+    <path d="M55 118h20M249 118h20" stroke="#3f2718" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(235 32)">
+    <rect x="18" y="38" width="10" height="42" rx="5" fill="#6f8f5f"/>
+    <circle cx="23" cy="31" r="16" fill="#8aa87a"/>
+    <circle cx="9" cy="50" r="12" fill="#7d9b6d"/>
+    <circle cx="39" cy="52" r="12" fill="#9cb78d"/>
+  </g>
+</svg>
